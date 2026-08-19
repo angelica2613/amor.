@@ -1,0 +1,1367 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Eres Mi Universo 💙</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+
+<style>
+
+/* =========================================================
+   GENERAL
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    font-family: 'DM Sans', sans-serif;
+
+    color: #ffffff;
+
+    background:
+        radial-gradient(
+            circle at 50% 15%,
+            rgba(30, 64, 175, 0.35),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 15% 80%,
+            rgba(37, 99, 235, 0.16),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 85% 70%,
+            rgba(14, 165, 233, 0.12),
+            transparent 28%
+        ),
+        #020617;
+}
+
+
+/* =========================================================
+   ESTRELLAS DEL FONDO
+========================================================= */
+
+#space {
+    position: fixed;
+    inset: 0;
+    z-index: -5;
+    pointer-events: none;
+}
+
+.star {
+    position: absolute;
+
+    width: 2px;
+    height: 2px;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 5px #ffffff,
+        0 0 10px #7dd3fc;
+
+    animation:
+        twinkle var(--time) ease-in-out infinite;
+
+    animation-delay: var(--delay);
+}
+
+@keyframes twinkle {
+
+    0%, 100% {
+        opacity: 0.15;
+        transform: scale(0.6);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.5);
+    }
+}
+
+
+/* =========================================================
+   CONTENEDOR
+========================================================= */
+
+.container {
+    width: min(1050px, 92%);
+    margin: auto;
+}
+
+
+/* =========================================================
+   PORTADA
+========================================================= */
+
+.hero {
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 40px 20px;
+}
+
+.small-title {
+
+    margin-bottom: 25px;
+
+    font-size: 0.7rem;
+
+    letter-spacing: 5px;
+
+    text-transform: uppercase;
+
+    color: #7dd3fc;
+
+    opacity: 0.8;
+}
+
+.hero h1 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: clamp(4rem, 12vw, 8rem);
+
+    font-weight: 600;
+
+    letter-spacing: 8px;
+
+    background:
+        linear-gradient(
+            120deg,
+            #ffffff,
+            #dbeafe,
+            #7dd3fc,
+            #60a5fa,
+            #ffffff
+        );
+
+    background-size: 300%;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+
+    animation: titleShine 6s ease infinite;
+
+    filter:
+        drop-shadow(
+            0 0 25px rgba(59,130,246,0.25)
+        );
+}
+
+@keyframes titleShine {
+
+    0% {
+        background-position: 0%;
+    }
+
+    50% {
+        background-position: 100%;
+    }
+
+    100% {
+        background-position: 0%;
+    }
+}
+
+.hero-subtitle {
+
+    margin-top: 15px;
+
+    font-family: 'Caveat', cursive;
+
+    font-size: 2rem;
+
+    color: #bae6fd;
+}
+
+.scroll {
+
+    margin-top: 65px;
+
+    font-size: 0.7rem;
+
+    letter-spacing: 4px;
+
+    color: #64748b;
+}
+
+.scroll span {
+
+    display: block;
+
+    margin-top: 12px;
+
+    font-size: 1.3rem;
+
+    animation: arrowDown 1.5s infinite;
+}
+
+@keyframes arrowDown {
+
+    0%,100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(8px);
+    }
+}
+
+
+/* =========================================================
+   SECCIÓN DEL CORAZÓN
+========================================================= */
+
+.heart-section {
+
+    min-height: 750px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   AURA GRANDE
+========================================================= */
+
+.heart-aura {
+
+    position: absolute;
+
+    width: 520px;
+    height: 520px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(37,99,235,0.30) 0%,
+            rgba(37,99,235,0.15) 28%,
+            rgba(14,165,233,0.08) 45%,
+            transparent 70%
+        );
+
+    filter: blur(25px);
+
+    animation: auraPulse 2.4s ease-in-out infinite;
+
+}
+
+@keyframes auraPulse {
+
+    0%,100% {
+        transform: scale(0.85);
+        opacity: 0.55;
+    }
+
+    50% {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+}
+
+
+/* =========================================================
+   CORAZÓN REAL
+========================================================= */
+
+.heart-wrapper {
+
+    position: relative;
+
+    width: 360px;
+    height: 330px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 5;
+
+    animation: heartBeat 1.9s ease-in-out infinite;
+}
+
+
+/*
+   EL CORAZÓN ES UN SVG REAL.
+   NO SON DOS CÍRCULOS.
+*/
+
+.heart-svg {
+
+    width: 330px;
+    height: 330px;
+
+    overflow: visible;
+
+    filter:
+        drop-shadow(
+            0 0 8px rgba(96,165,250,1)
+        )
+        drop-shadow(
+            0 0 20px rgba(59,130,246,0.95)
+        )
+        drop-shadow(
+            0 0 45px rgba(37,99,235,0.85)
+        )
+        drop-shadow(
+            0 0 80px rgba(30,64,175,0.55)
+        );
+}
+
+
+/* =========================================================
+   LATIDO
+========================================================= */
+
+@keyframes heartBeat {
+
+    0% {
+        transform: scale(1);
+    }
+
+    8% {
+        transform: scale(1.06);
+    }
+
+    16% {
+        transform: scale(1);
+    }
+
+    24% {
+        transform: scale(1.11);
+    }
+
+    38% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* =========================================================
+   BRILLO INTERNO DEL CORAZÓN
+========================================================= */
+
+.heart-light {
+
+    position: absolute;
+
+    width: 130px;
+    height: 130px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255,255,255,0.75),
+            rgba(125,211,252,0.30) 30%,
+            transparent 70%
+        );
+
+    filter: blur(15px);
+
+    pointer-events: none;
+
+    animation: lightPulse 1.9s ease-in-out infinite;
+
+}
+
+@keyframes lightPulse {
+
+    0%,100% {
+        transform: scale(0.75);
+        opacity: 0.25;
+    }
+
+    50% {
+        transform: scale(1.2);
+        opacity: 0.7;
+    }
+}
+
+
+/* =========================================================
+   ÓRBITA
+========================================================= */
+
+.orbit {
+
+    position: absolute;
+
+    width: 500px;
+    height: 170px;
+
+    border: 1px solid rgba(125,211,252,0.20);
+
+    border-radius: 50%;
+
+    transform: rotate(-18deg);
+
+    animation: orbitMove 10s linear infinite;
+
+    pointer-events: none;
+}
+
+.orbit::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    box-shadow:
+        0 0 8px white,
+        0 0 18px #7dd3fc,
+        0 0 35px #2563eb;
+
+    top: -4px;
+    left: 50%;
+}
+
+@keyframes orbitMove {
+
+    from {
+        transform:
+            rotate(-18deg)
+            rotate(0deg);
+    }
+
+    to {
+        transform:
+            rotate(-18deg)
+            rotate(360deg);
+    }
+}
+
+
+/* =========================================================
+   PARTÍCULAS ALREDEDOR
+========================================================= */
+
+.particle {
+
+    position: absolute;
+
+    width: 4px;
+    height: 4px;
+
+    border-radius: 50%;
+
+    background: #bae6fd;
+
+    box-shadow:
+        0 0 7px #bae6fd,
+        0 0 18px #38bdf8;
+
+    animation:
+        particleFloat var(--duration)
+        ease-in-out infinite;
+
+    animation-delay: var(--delay);
+
+    pointer-events: none;
+}
+
+@keyframes particleFloat {
+
+    0%,100% {
+
+        transform:
+            translate(0,0)
+            scale(0.4);
+
+        opacity: 0.1;
+    }
+
+    50% {
+
+        transform:
+            translate(var(--x),var(--y))
+            scale(1.5);
+
+        opacity: 0.9;
+    }
+}
+
+
+/* =========================================================
+   CARTA
+========================================================= */
+
+.letter {
+
+    max-width: 820px;
+
+    margin:
+        0 auto 140px;
+
+    padding:
+        65px 55px;
+
+    background:
+        rgba(15,23,42,0.58);
+
+    border:
+        1px solid
+        rgba(125,211,252,0.15);
+
+    border-radius: 30px;
+
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+
+        0 30px 80px
+        rgba(0,0,0,0.45),
+
+        inset 0 1px
+        rgba(255,255,255,0.05);
+}
+
+.letter p {
+
+    color: #dbeafe;
+
+    font-size: 1.08rem;
+
+    line-height: 2;
+
+    margin-bottom: 22px;
+}
+
+.highlight {
+
+    color: #7dd3fc;
+
+    font-weight: 600;
+
+    text-shadow:
+        0 0 12px
+        rgba(56,189,248,0.3);
+}
+
+.signature {
+
+    margin-top: 40px;
+
+    text-align: right;
+
+    font-family: 'Caveat', cursive;
+
+    font-size: 2.2rem;
+
+    color: #bae6fd;
+}
+
+
+/* =========================================================
+   GALERÍA
+========================================================= */
+
+.section {
+
+    padding-bottom: 120px;
+}
+
+.section-header {
+
+    text-align: center;
+
+    margin-bottom: 55px;
+}
+
+.section-header small {
+
+    color: #60a5fa;
+
+    letter-spacing: 4px;
+
+    text-transform: uppercase;
+
+    font-size: 0.7rem;
+}
+
+.section-header h2 {
+
+    margin-top: 12px;
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 3rem;
+}
+
+.section-header p {
+
+    margin-top: 10px;
+
+    color: #64748b;
+}
+
+.gallery {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap: 30px;
+}
+
+.photo {
+
+    padding:
+        10px
+        10px
+        45px;
+
+    background: #f8fafc;
+
+    border-radius: 5px;
+
+    box-shadow:
+        0 20px 50px
+        rgba(0,0,0,0.45);
+
+    transition: 0.5s ease;
+}
+
+.photo:nth-child(1) {
+    transform: rotate(-3deg);
+}
+
+.photo:nth-child(2) {
+    transform: rotate(2deg);
+}
+
+.photo:nth-child(3) {
+    transform: rotate(-2deg);
+}
+
+.photo:hover {
+
+    transform:
+        translateY(-15px)
+        rotate(0deg)
+        scale(1.03);
+}
+
+.photo img {
+
+    display: block;
+
+    width: 100%;
+    height: 300px;
+
+    object-fit: cover;
+}
+
+.photo p {
+
+    margin-top: 12px;
+
+    text-align: center;
+
+    color: #172033;
+
+    font-family: 'Caveat', cursive;
+
+    font-size: 1.5rem;
+}
+
+
+/* =========================================================
+   FINAL
+========================================================= */
+
+.final {
+
+    min-height: 70vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.final .symbol {
+
+    margin-bottom: 30px;
+
+    font-size: 2rem;
+
+    color: #7dd3fc;
+
+    text-shadow:
+        0 0 20px #38bdf8;
+}
+
+.final h2 {
+
+    max-width: 800px;
+
+    font-family:
+        'Playfair Display',
+        serif;
+
+    font-size:
+        clamp(
+            2.5rem,
+            7vw,
+            5rem
+        );
+
+    line-height: 1.2;
+}
+
+.final h2 span {
+
+    color: #7dd3fc;
+}
+
+.final p {
+
+    margin-top: 25px;
+
+    color: #64748b;
+
+    font-family: 'Caveat', cursive;
+
+    font-size: 1.8rem;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+
+    padding: 40px 20px;
+
+    text-align: center;
+
+    color: #475569;
+
+    font-size: 0.75rem;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================================
+   MÓVIL
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .hero h1 {
+        font-size: 4rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.6rem;
+    }
+
+    .heart-wrapper {
+        width: 300px;
+        height: 280px;
+    }
+
+    .heart-svg {
+        width: 290px;
+        height: 290px;
+    }
+
+    .orbit {
+        width: 350px;
+        height: 120px;
+    }
+
+    .heart-aura {
+        width: 380px;
+        height: 380px;
+    }
+
+    .letter {
+        padding:
+            40px 25px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+
+        max-width: 400px;
+
+        margin: auto;
+    }
+
+    .photo img {
+        height: 330px;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     FONDO
+========================================================= -->
+
+<div id="space"></div>
+
+
+<!-- =========================================================
+     PORTADA
+========================================================= -->
+
+<section class="hero">
+
+    <div class="small-title">
+
+        Para la persona que hace especial mi universo
+
+    </div>
+
+
+    <h1>
+
+        TE AMO
+
+    </h1>
+
+
+    <div class="hero-subtitle">
+
+        En este y en todos los universos posibles ✨
+
+    </div>
+
+
+    <div class="scroll">
+
+        DESLIZA
+
+        <span>↓</span>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     CORAZÓN
+========================================================= -->
+
+<section class="heart-section">
+
+
+    <!-- Aura -->
+
+    <div class="heart-aura"></div>
+
+
+    <!-- Órbita -->
+
+    <div class="orbit"></div>
+
+
+    <!-- CORAZÓN REAL -->
+
+    <div class="heart-wrapper">
+
+        <svg
+            class="heart-svg"
+            viewBox="0 0 512 512"
+            xmlns="http://www.w3.org/2000/svg"
+        >
+
+            <defs>
+
+                <!-- Degradado azul -->
+
+                <linearGradient
+                    id="blueHeart"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                >
+
+                    <stop
+                        offset="0%"
+                        stop-color="#bfdbfe"
+                    />
+
+                    <stop
+                        offset="20%"
+                        stop-color="#60a5fa"
+                    />
+
+                    <stop
+                        offset="50%"
+                        stop-color="#2563eb"
+                    />
+
+                    <stop
+                        offset="80%"
+                        stop-color="#1d4ed8"
+                    />
+
+                    <stop
+                        offset="100%"
+                        stop-color="#172554"
+                    />
+
+                </linearGradient>
+
+
+                <!-- Brillo -->
+
+                <radialGradient
+                    id="heartGlow"
+                    cx="35%"
+                    cy="25%"
+                    r="70%"
+                >
+
+                    <stop
+                        offset="0%"
+                        stop-color="#ffffff"
+                        stop-opacity="0.65"
+                    />
+
+                    <stop
+                        offset="20%"
+                        stop-color="#bae6fd"
+                        stop-opacity="0.25"
+                    />
+
+                    <stop
+                        offset="55%"
+                        stop-color="#60a5fa"
+                        stop-opacity="0.08"
+                    />
+
+                    <stop
+                        offset="100%"
+                        stop-color="#2563eb"
+                        stop-opacity="0"
+                    />
+
+                </radialGradient>
+
+
+                <!-- Brillo suave -->
+
+                <filter
+                    id="heartFilter"
+                    x="-40%"
+                    y="-40%"
+                    width="180%"
+                    height="180%"
+                >
+
+                    <feGaussianBlur
+                        stdDeviation="5"
+                        result="blur"
+                    />
+
+                    <feMerge>
+
+                        <feMergeNode
+                            in="blur"
+                        />
+
+                        <feMergeNode
+                            in="SourceGraphic"
+                        />
+
+                    </feMerge>
+
+                </filter>
+
+            </defs>
+
+
+            <!--
+                FORMA REAL DEL CORAZÓN
+                No círculos separados.
+            -->
+
+            <path
+                d="
+                M256 470
+
+                C245 460 78 325 48 220
+
+                C17 111 88 42 173 42
+
+                C216 42 245 65 256 100
+
+                C267 65 296 42 339 42
+
+                C424 42 495 111 464 220
+
+                C434 325 267 460 256 470
+
+                Z
+                "
+
+                fill="url(#blueHeart)"
+
+                filter="url(#heartFilter)"
+            />
+
+
+            <!-- Brillo sobre el corazón -->
+
+            <path
+                d="
+                M256 470
+
+                C245 460 78 325 48 220
+
+                C17 111 88 42 173 42
+
+                C216 42 245 65 256 100
+
+                C267 65 296 42 339 42
+
+                C424 42 495 111 464 220
+
+                C434 325 267 460 256 470
+
+                Z
+                "
+
+                fill="url(#heartGlow)"
+
+            />
+
+
+            <!-- Pequeños reflejos -->
+
+            <ellipse
+                cx="150"
+                cy="125"
+                rx="65"
+                ry="35"
+
+                fill="#ffffff"
+
+                opacity="0.08"
+
+                transform="rotate(-25 150 125)"
+            />
+
+        </svg>
+
+
+        <!-- Luz interior -->
+
+        <div class="heart-light"></div>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =========================================================
+     CONTENIDO
+========================================================= -->
+
+<div class="container">
+
+
+<!-- =========================================================
+     CARTA
+========================================================= -->
+
+<section class="letter">
+
+    <p>
+
+        Entre
+        <span class="highlight">
+            millones de estrellas, planetas y galaxias
+        </span>,
+        tuve la suerte de encontrarte a ti.
+
+    </p>
+
+
+    <p>
+
+        Y desde que llegaste a mi vida entendí que no necesitaba
+        conocer todo el universo para sentir que lo tenía todo.
+
+        <span class="highlight">
+            Me bastaba con tenerte a mi lado.
+        </span>
+
+    </p>
+
+
+    <p>
+
+        Gracias por cada sonrisa, cada momento, cada conversación
+        y por todos esos pequeños recuerdos que poco a poco
+        se convirtieron en algo enorme para mí.
+
+    </p>
+
+
+    <p>
+
+        Si pudiera elegir un lugar entre todos los universos
+        posibles, volvería a elegir aquel donde nuestros caminos
+        se encontraron.
+
+    </p>
+
+
+    <div class="signature">
+
+        Siempre tú. 💙
+
+    </div>
+
+</section>
+
+
+<section class="final">
+
+    <div class="symbol">
+        ✦ ✧ ✦
+    </div>
+
+
+    <h2>
+
+        De todas las casualidades
+        del universo,
+
+        <span>
+            tú eres mi favorita.
+        </span>
+
+    </h2>
+
+
+    <p>
+
+        Y esta historia todavía tiene muchos capítulos por escribir... 💙
+
+    </p>
+
+</section>
+
+
+</div>
+
+
+
+<footer>
+
+    HECHO CON AMOR • PARA TI • ∞
+
+</footer>
+
+
+
+<script>
+
+/* =========================================================
+   ESTRELLAS DEL FONDO
+========================================================= */
+
+const space =
+    document.getElementById("space");
+
+
+for (let i = 0; i < 190; i++) {
+
+    const star =
+        document.createElement("div");
+
+    star.classList.add("star");
+
+
+    star.style.left =
+        Math.random() * 100 + "%";
+
+
+    star.style.top =
+        Math.random() * 100 + "%";
+
+
+    const size =
+        Math.random() * 2 + 1;
+
+
+    star.style.width =
+        size + "px";
+
+
+    star.style.height =
+        size + "px";
+
+
+    star.style.setProperty(
+        "--time",
+        (2 + Math.random() * 4) + "s"
+    );
+
+
+    star.style.setProperty(
+        "--delay",
+        Math.random() * 5 + "s"
+    );
+
+
+    space.appendChild(star);
+
+}
+
+
+
+/* =========================================================
+   PARTÍCULAS ALREDEDOR DEL CORAZÓN
+========================================================= */
+
+const heartSection =
+    document.querySelector(
+        ".heart-section"
+    );
+
+
+for (let i = 0; i < 70; i++) {
+
+    const particle =
+        document.createElement("div");
+
+
+    particle.classList.add(
+        "particle"
+    );
+
+
+    particle.style.left =
+        (
+            Math.random() * 600 - 300
+        ) + "px";
+
+
+    particle.style.top =
+        (
+            Math.random() * 600 - 300
+        ) + "px";
+
+
+    particle.style.setProperty(
+        "--x",
+        (
+            Math.random() * 100 - 50
+        ) + "px"
+    );
+
+
+    particle.style.setProperty(
+        "--y",
+        (
+            Math.random() * 100 - 50
+        ) + "px"
+    );
+
+
+    particle.style.setProperty(
+        "--duration",
+        (
+            3 + Math.random() * 5
+        ) + "s"
+    );
+
+
+    particle.style.setProperty(
+        "--delay",
+        Math.random() * 5 + "s"
+    );
+
+
+    heartSection.appendChild(
+        particle
+    );
+
+}
+
+</script>
+
+
+</body>
+
+</html>
